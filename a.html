@@ -5,25 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>han_jee</title>
     <style>
-        body {
+      body {
         text-align: center;
       }
 
       img {
-        margin-top: 50px;
+        max-width: 100%; /* Shrinks the GIF to fit inside the card on any phone */
+        height: auto;
       }
-        .card {
-    border: 6px solid #A3D2B5;
-    height: auto;
-    width: 90%;
-    max-width: 500px;        
-    background-color: #FFF0E5;
-    padding: 50px;
-    border-radius: 25px;
-    margin: 50px auto;
-    box-sizing: border-box;        
-    }
-        .back-btn {
+
+      .card {
+        border: 6px solid #A3D2B5;
+        height: auto;
+        width: 90%;
+        max-width: 500px;
+        background-color: #FFF0E5;
+        padding: 25px;    /* Smaller padding gives the GIF room on narrow phones */
+        border-radius: 25px;
+        margin: 40px auto;
+        box-sizing: border-box;
+      }
+
+      .back-btn {
         width: 90px;
         height: 35px;
         font-size: 16px;
@@ -31,13 +34,13 @@
         background-color: #FFEAF0;
         border-radius: 25px;
         border: 1px solid black;
-        }
+      }
     </style>
 </head>
 <body>
   <div class="card">
-  <img src="ebe440a4d7c502e699b705ffc5ba02e4.gif" width="300">
+    <img src="ebe440a4d7c502e699b705ffc5ba02e4.gif" width="300">
   </div>
-  <a href="page2_iii.html"><button class="back-btn"><--back</button></a>
+  <a href="page2_iii.html"><button class="back-btn">&lt;--back</button></a>
 </body>
 </html>
